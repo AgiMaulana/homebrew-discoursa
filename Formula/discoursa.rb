@@ -3,26 +3,26 @@
 class Discoursa < Formula
   desc "Local-first social media intelligence & comments scraper CLI (Discoursa)"
   homepage "https://github.com/AgiMaulana/discoursa"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/AgiMaulana/discoursa/releases/download/v#{version}/discoursa_#{version}_darwin_arm64.tar.gz"
-      sha256 "c33421daabdbe19fe5bdb6ce0465dcc45f136699d54925e3245ed1f4d6c371fa"
+      sha256 "03fd3e978b519e51e6ffcd2b4442db6232f53c217ee6b1c1ee955becff2ae4f3"
     else
       url "https://github.com/AgiMaulana/discoursa/releases/download/v#{version}/discoursa_#{version}_darwin_amd64.tar.gz"
-      sha256 "69b463e1116fe09af00c6f1ac0685389f5bd904ca85faf628281a29083be9246"
+      sha256 "4d56f4b97e62a5e3c47915be10821edf6549d5fd6e02cd910d0a853052645ed1"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/AgiMaulana/discoursa/releases/download/v#{version}/discoursa_#{version}_linux_arm64.tar.gz"
-      sha256 "60581da16a53da9187714eb41e9aa66998871ac9c29f28af32a3d64b8918d181"
+      sha256 "cf7591cc5624d53b98ec42c0db565bd7d86bd612e7085288629b4b9def498efe"
     else
       url "https://github.com/AgiMaulana/discoursa/releases/download/v#{version}/discoursa_#{version}_linux_amd64.tar.gz"
-      sha256 "9b20f19576df061d97e3456ce795e14d6db13101d7ea6cbe68e032ed566013ca"
+      sha256 "1c4476696c0ebc2dd830f1814d694338f2ab7445cb3a88f2fd1e45fa2b0ca7da"
     end
   end
 
