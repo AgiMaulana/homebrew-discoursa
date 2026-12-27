@@ -1,8 +1,8 @@
 # Rendered by .github/workflows/release.yml on every vX.Y.Z tag, then pushed to
 # AgiMaulana/homebrew-discoursa as Casks/discoursa.rb. Edit this file, not the tap.
 cask "discoursa" do
-  version "1.2.0"
-  sha256 "93c9d4861f0aed5055bd842445e81091966a4406a790a5b3133ec3c16803eb18"
+  version "1.3.0"
+  sha256 "e8bd564787c4a3c2fd5a1518eb035813f46df69c68bbcaa34a59576cddeca641"
 
   url "https://github.com/AgiMaulana/discoursa/releases/download/v#{version}/Discoursa-v#{version}-macos-universal.zip"
   name "Discoursa"
